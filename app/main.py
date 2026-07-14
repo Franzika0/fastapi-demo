@@ -25,3 +25,9 @@ def hello():
     return {
         "message": "Hello from FastAPI!"
     }
+
+@app.get("/api/hello")
+def hello():
+    return {"message": "Hello from FastAPI By API"}
+
+
